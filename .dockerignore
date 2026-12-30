@@ -1,0 +1,7 @@
+.git
+.env
+.env.docker
+vendor
+node_modules
+storage/logs/*
+
